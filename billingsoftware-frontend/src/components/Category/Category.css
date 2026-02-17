@@ -1,0 +1,45 @@
+/* ===== CATEGORY CARD HOVER ===== */
+.category-hover {
+    position: relative;
+    background: #23272f;
+    border: 1px solid #2a2f36;
+    border-radius: 14px;
+    padding: 15px;
+    transition: all 0.3s ease;
+}
+
+.category-hover:hover {
+    transform: translateY(-6px);
+    border-color: #ffc107;
+    box-shadow: 0 12px 25px rgba(255, 193, 7, 0.08);
+}
+
+/* ===== ACTIVE CATEGORY INDICATOR ===== */
+.active-category {
+    position: absolute;
+    right: 16px;
+    top: 20%;
+    transform: translateY(-50%);
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: #ffc107;
+    box-shadow: 0 0 10px rgba(255, 193, 7, 0.6);
+    color: black;
+}
+
+/* ===== CATEGORY IMAGE ===== */
+.category-image {
+    width: 64px;
+    height: 64px;
+    border-radius: 12px;
+    border: 2px solid #2a2f36;
+    object-fit: cover;
+    transition: all 0.3s ease;
+}
+
+/* Image hover glow */
+.category-hover:hover .category-image {
+    border-color: #ffc107;
+    box-shadow: 0 0 12px rgba(255, 193, 7, 0.25);
+}

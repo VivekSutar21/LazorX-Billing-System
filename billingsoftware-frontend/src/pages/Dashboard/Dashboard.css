@@ -1,0 +1,206 @@
+/* ===== GLOBAL ===== */
+body, html {
+    height: 100%;
+    background: linear-gradient(135deg, #111315, #1a1d21);
+    font-family: 'Segoe UI', sans-serif;
+    color: #e4e6eb;
+}
+
+/* ===== WRAPPER ===== */
+.dashboard-wrapper {
+    min-height: 100vh;
+    padding: 40px;
+}
+
+/* ===== HEADER ===== */
+.dashboard-header {
+    margin-bottom: 40px;
+}
+
+.dashboard-title {
+    font-size: 30px;
+    font-weight: 700;
+    color: #ffc107;
+}
+
+.dashboard-subtitle {
+    color: #9da3ae;
+    margin-top: 5px;
+}
+
+/* ===== STATS PANEL ===== */
+.stats-panel {
+    display: flex;
+    gap: 30px;
+    margin-bottom: 50px;
+    flex-wrap: wrap;
+}
+
+/* ===== STAT CARD ===== */
+.stat-card {
+    flex: 1;
+    min-width: 260px;
+    background: #1c1f24;
+    border-radius: 18px;
+    padding: 30px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    border: 1px solid #2a2f36;
+    transition: 0.3s ease;
+    position: relative;
+}
+
+.stat-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 4px;
+    width: 100%;
+    background: linear-gradient(90deg, #ffc107, #ff9800);
+    border-top-left-radius: 18px;
+    border-top-right-radius: 18px;
+}
+
+.stat-card:hover {
+    transform: translateY(-6px);
+    border-color: #ffc107;
+    box-shadow: 0 20px 40px rgba(255, 193, 7, 0.1);
+}
+
+/* ===== ICON ===== */
+.stat-icon {
+    font-size: 28px;
+    width: 60px;
+    height: 60px;
+    border-radius: 14px;
+    background: #2a2f36;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ffc107;
+}
+
+/* ===== CONTENT ===== */
+.stat-content h3 {
+    font-size: 13px;
+    color: #9da3ae;
+    margin-bottom: 6px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.stat-content p {
+    font-size: 26px;
+    font-weight: 700;
+    color: #ffffff;
+}
+
+/* ===== RECENT ORDERS ===== */
+.recent-orders-card {
+    background: #1c1f24;
+    border-radius: 18px;
+    padding: 30px;
+    border: 1px solid #2a2f36;
+}
+
+.recent-orders-title {
+    font-size: 18px;
+    font-weight: 600;
+    color: #ffc107;
+    margin-bottom: 25px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* ===== TABLE ===== */
+.orders-table-container {
+    overflow-x: auto;
+}
+
+.orders-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.orders-table th {
+    background: #23272f;
+    color: #ffc107;
+    padding: 16px;
+    text-align: left;
+    font-size: 12px;
+    text-transform: uppercase;
+}
+
+.orders-table td {
+    padding: 16px;
+    border-bottom: 1px solid #2a2f36;
+    color: #d1d5db;
+}
+
+.orders-table tr:hover {
+    background-color: #23272f;
+}
+
+/* ===== STATUS ===== */
+.status-badge {
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.status-paid {
+    background: rgba(40, 167, 69, 0.15);
+    color: #28a745;
+}
+
+.status-pending {
+    background: rgba(255, 193, 7, 0.15);
+    color: #ffc107;
+}
+
+.status-cancelled {
+    background: rgba(220, 53, 69, 0.15);
+    color: #dc3545;
+}
+
+/* ===== LOADING ===== */
+.dashboard-loading,
+.dashboard-error {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 18px;
+    color: #ffc107;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    .stats-panel {
+        flex-direction: column;
+    }
+}
+.report-btn {
+    background: linear-gradient(135deg, #ffc107, #ffb300);
+    border: none;
+    color: #111;
+    font-weight: 600;
+    padding: 10px 18px;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.report-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(255, 193, 7, 0.3);
+}
+
+.report-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}

@@ -1,0 +1,125 @@
+/* ===== MAIN CONTAINER ===== */
+.explore-container {
+    display: flex;
+    gap: 30px;
+    padding: 40px;
+    height: calc(100vh - 5rem);
+    box-sizing: border-box;
+    background: linear-gradient(135deg, #111315, #1a1d21);
+}
+
+/* ===== LEFT COLUMN ===== */
+.left-column {
+    flex: 0.7;
+    background: #1c1f24;
+    border-radius: 16px;
+    padding: 25px;
+    border: 1px solid #2a2f36;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+    transition: 0.3s ease;
+    order: 2;
+}
+
+.left-column:hover {
+    border-color: #ffc107;
+}
+
+/* ===== FIRST ROW ===== */
+.first-row {
+    flex: 0.3;
+}
+
+/* ===== DIVIDER ===== */
+.horizontal-line {
+    margin: 25px 0;
+    border: none;
+    height: 1px;
+    background: linear-gradient(to right, transparent, #ffc107, transparent);
+}
+
+/* ===== SECOND ROW ===== */
+.second-row {
+    flex: 0.7;
+    overflow-y: auto;
+}
+
+/* ===== RIGHT COLUMN (CART PANEL) ===== */
+.right-column {
+    flex: 0.3;
+    background: #1c1f24;
+    border-radius: 16px;
+    padding: 25px;
+    border: 1px solid #2a2f36;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    overflow: hidden;
+    color: white;
+    order: 1;
+}
+
+
+.right-column:hover {
+    border-color: #ffc107;
+}
+
+/* ===== CART SUMMARY ===== */
+.cart-summary-container {
+    margin-top: auto;
+    padding-top: 20px;
+    border-top: 1px solid #2a2f36;
+}
+
+/* ===== CART ITEM ===== */
+.cart-item {
+    background: #23272f;
+    padding: 15px;
+    border-radius: 12px;
+    border: 1px solid #2a2f36;
+    margin-bottom: 15px;
+    transition: 0.3s ease;
+}
+
+.cart-item:hover {
+    border-color: #ffc107;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(255, 193, 7, 0.08);
+}
+
+/* ===== TEXT STYLING ===== */
+.left-column h3,
+.right-column h3 {
+    color: #ffc107;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+.left-column p,
+.right-column p {
+    color: #d1d5db;
+}
+
+/* ===== SCROLLBAR STYLING ===== */
+.second-row::-webkit-scrollbar {
+    width: 6px;
+}
+
+.second-row::-webkit-scrollbar-thumb {
+    background-color: #ffc107;
+    border-radius: 10px;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 992px) {
+    .explore-container {
+        flex-direction: column;
+        height: auto;
+    }
+
+    .left-column,
+    .right-column {
+        width: 100%;
+    }
+}

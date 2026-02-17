@@ -1,0 +1,25 @@
+# Java
+target/
+*.log
+
+# Node
+node_modules/
+dist/
+build/
+
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# IDE
+.idea/
+.vscode/
+
+# Env
+.env
+src/main/resources/application.properties
+
+# OS
+.DS_Store
+Thumbs.db

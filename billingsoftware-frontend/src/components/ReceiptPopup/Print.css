@@ -1,0 +1,38 @@
+@media print {
+
+    body * {
+        visibility: hidden;
+        color: black;
+    }
+
+    .receipt-popup,
+    .receipt-popup * {
+        visibility: visible;
+    }
+
+    .receipt-popup-overlay {
+        position: absolute !important;
+        inset: 0;
+        background: none !important;
+    }
+
+    .receipt-popup {
+        position: absolute !important;
+        top: 0;
+        left: 0;
+        width: 100% !important;
+        max-height: none !important;
+        overflow: visible !important;
+        box-shadow: none !important;
+        border: none !important;
+    }
+
+    .cart-items-scrollable {
+        max-height: none !important;
+        overflow: visible !important;
+    }
+
+    .receipt-popup .btn {
+        display: none !important;
+    }
+}

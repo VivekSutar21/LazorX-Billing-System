@@ -1,0 +1,89 @@
+/* ===== NAVBAR BASE ===== */
+.navbar {
+    background: linear-gradient(135deg, #111315, #1a1d21);
+    border-bottom: 1px solid #2a2f36;
+    padding: 14px 40px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+/* ===== BRAND ===== */
+.navbar-brand {
+    font-weight: 700;
+    font-size: 1.4rem;
+    color: #ffc107 !important;
+    letter-spacing: 1px;
+}
+
+/* ===== NAV LINKS ===== */
+.nav-link {
+    font-weight: 500;
+    text-transform: uppercase;
+    font-size: 13px;
+    margin-right: 20px;
+    color: #d1d5db !important;
+    position: relative;
+    transition: all 0.3s ease;
+}
+
+/* Hover effect */
+.nav-link:hover {
+    color: #ffc107 !important;
+}
+
+/* Active link underline animation */
+.nav-link.active {
+    color: #ffc107 !important;
+}
+
+.nav-link.active::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    width: 100%;
+    height: 3px;
+    background: #ffc107;
+    border-radius: 5px;
+}
+
+/* ===== SEARCH INPUT ===== */
+.form-control {
+    background: #23272f;
+    border: 1px solid #2a2f36;
+    border-radius: 30px 0 0 30px;
+    color: #e4e6eb;
+    padding: 8px 14px;
+}
+
+.form-control:focus {
+    outline: none;
+    border-color: #ffc107;
+    box-shadow: 0 0 0 2px rgba(255, 193, 7, 0.15);
+}
+
+/* ===== SEARCH BUTTON ===== */
+.btn-outline-light {
+    background: #ffc107;
+    color: #111315;
+    border: none;
+    border-radius: 0 30px 30px 0;
+    padding: 8px 16px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.btn-outline-light:hover {
+    background: #ffca2c;
+    transform: translateY(-2px);
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    .navbar {
+        padding: 12px 20px;
+    }
+
+    .nav-link {
+        margin-right: 10px;
+    }
+}

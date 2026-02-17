@@ -1,0 +1,89 @@
+/* ===== MAIN CATEGORY CONTAINER ===== */
+.category-container {
+    display: flex;
+    gap: 30px;
+    padding: 40px;
+    height: calc(100vh - 5rem);
+    box-sizing: border-box;
+    background: linear-gradient(135deg, #111315, #1a1d21);
+}
+
+/* ===== LEFT COLUMN ===== */
+.left-column {
+    flex: 0.7;
+    background: #1c1f24;
+    border-radius: 16px;
+    padding: 25px;
+    height: 100%;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    border: 1px solid #2a2f36;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+    transition: 0.3s ease;
+}
+
+.left-column:hover {
+    border-color: #ffc107;
+}
+
+/* ===== RIGHT COLUMN ===== */
+.right-column {
+    flex: 0.3;
+    background: #1c1f24;
+    border-radius: 16px;
+    padding: 25px;
+    height: 100%;
+    box-sizing: border-box;
+    border: 1px solid #2a2f36;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+    transition: 0.3s ease;
+}
+
+.right-column:hover {
+    border-color: #ffc107;
+}
+
+/* ===== HEADINGS ===== */
+.left-column h3,
+.right-column h3 {
+    color: #ffc107;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+/* ===== CONTENT TEXT ===== */
+.left-column p,
+.right-column p {
+    color: #d1d5db;
+    line-height: 1.6;
+}
+
+/* ===== OPTIONAL CARD STYLE INSIDE COLUMNS ===== */
+.category-card {
+    background: #23272f;
+    border-radius: 12px;
+    padding: 15px;
+    border: 1px solid #2a2f36;
+    margin-bottom: 15px;
+    transition: 0.3s ease;
+}
+
+.category-card:hover {
+    border-color: #ffc107;
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(255, 193, 7, 0.08);
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 992px) {
+    .category-container {
+        flex-direction: column;
+        height: auto;
+    }
+
+    .left-column,
+    .right-column {
+        width: 100%;
+    }
+}
